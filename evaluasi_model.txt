@@ -1,0 +1,26 @@
+EVALUASI MODEL PREDIKSI IPK
+
+Dataset: dataset_alumni_2(1).csv
+Jumlah baris: 10
+Kolom fitur: IPS1, IPS2, IPS3
+Target: IPK_Akhir
+Pembagian data: train_test_split(test_size=0.2, random_state=42)
+Model: StandardScaler + LinearRegression (Pipeline)
+
+MAE  : 0.0224
+RMSE : 0.0259
+R2   : 0.9964
+
+Versi library:
+scikit-learn: 1.8.0
+pandas: 2.2.3
+joblib: 1.5.3
+
+Rentang data:
+IPS1: 2.40 - 3.80
+IPS2: 2.60 - 3.70
+IPS3: 2.70 - 3.75
+
+Catatan: dataset hanya berisi 10 baris. Nilai metrik pada satu pembagian data uji kecil
+dapat berubah signifikan jika pembagian data berubah. Hasil ini adalah demonstrasi
+praktikum, bukan bukti performa generalisasi yang kuat.
